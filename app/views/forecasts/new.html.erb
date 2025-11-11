@@ -1,0 +1,10 @@
+<h2>Enter Address for Forecast</h2>
+
+<%= form_with url: forecast_path, method: :post, local: true do |form| %>
+  <%= form.text_field :address, placeholder: "Enter address" %>
+  <%= form.submit "Get Forecast" %>
+<% end %>
+
+<% if flash[:error] %>
+  <p style="color: red"><%= flash[:error] %></p>
+<% end %>

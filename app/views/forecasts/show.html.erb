@@ -1,0 +1,10 @@
+<p>Weather Forecast for <strong><%= params[:address].strip %></strong></p>
+<p><strong>Location:</strong> <%= @data[:location] %></p>
+<p><strong>Temperature:</strong> <%= @data[:temperature] %>°C</p>
+<p><strong>High:</strong> <%= @data[:high] %>°C</p>
+<p><strong>Low:</strong> <%= @data[:low] %>°C</p>
+<p><strong>Description:</strong> <%= @data[:description] %></p>
+
+<p><em><%= @from_cache ? "Data loaded from cache" : "Fresh data from API" %></em></p>
+
+<%= link_to "Check another address", root_path %>
